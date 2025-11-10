@@ -1,0 +1,74 @@
+/* Form validation styles */
+.form-control.is-invalid {
+  border-color: #dc3545;
+  padding-right: calc(1.5em + 0.75rem);
+  background-image: none;
+}
+
+.form-control.is-valid {
+  border-color: #28a745;
+  padding-right: calc(1.5em + 0.75rem);
+  background-image: none;
+}
+
+.invalid-feedback {
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.password-strength-warning {
+  background: #fff3cd;
+  border: 1px solid #ffeeba;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #856404;
+}
+
+.password-strength-warning strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.strength-errors {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.strength-errors li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+}
+
+.strength-errors li:last-child {
+  margin-bottom: 0;
+}
+
+.strength-errors svg {
+  color: #dc3545;
+  flex-shrink: 0;
+}
+
+.password-strength-success {
+  background: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #155724;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.password-strength-success svg {
+  color: #28a745;
+  flex-shrink: 0;
+}
